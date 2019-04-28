@@ -6,7 +6,7 @@ Saved database of cities and timezones
 
 ***
 
-How it works:
+**How it works:**
 
 * Alexa call
 * Alexa sends city name to Raspberry Pi
