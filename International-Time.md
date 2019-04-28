@@ -1,4 +1,4 @@
-Saved database of cities and timezones
+Running "saveDict.py" creates a .txt database of cities and timezones.
 
 <<<< ADD DETAILS? >>>>
 
