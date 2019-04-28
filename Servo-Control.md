@@ -1,4 +1,5 @@
 Servo PWM controlled by duty cycle:
+
 Constant tick: 
 PWM freq = 1Hz
 Duty Cycle = 0.1
