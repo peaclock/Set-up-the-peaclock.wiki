@@ -1,4 +1,5 @@
 Parts required:
+
    Alexa Echo Dot or Alexa simulator
    Raspberry Pi 3
    360 degree continuous servo
